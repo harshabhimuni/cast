@@ -26,10 +26,10 @@ npm run build
 npm start
 ```
 
-Or run the app and database together with Docker Compose (reads `.env`):
+Or run the app and database together with Docker Compose (reads `.env`). Inside Compose the database host is `db`, not `localhost`, so override `DATABASE_URL`:
 
 ```bash
-docker compose up --build
+DATABASE_URL=postgres://postgres:postgres@db:5432/cast_db docker compose up --build
 ```
 
 ## Scripts
