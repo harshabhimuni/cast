@@ -8,7 +8,7 @@ Requires Node.js 20+ and PostgreSQL.
 
 ```bash
 # 1. Start Postgres (skip if you already have one)
-docker run -d --name cast-db -e POSTGRES_PASSWORD=postgres -e POSTGRES_DB=cast_db -p 5432:5432 postgres:16
+docker run -d --name cast-db -e POSTGRES_PASSWORD=postgres -e POSTGRES_DB=cast_db -p 127.0.0.1:5432:5432 postgres:16
 
 # 2. Configure and install
 cp .env.example .env        # edit DATABASE_URL if needed
